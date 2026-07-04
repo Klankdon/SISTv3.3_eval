@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment files (Protects your credentials)
+.env
+.env.dev
+.env.prod
+
+# Docker local volumes and databases
+local_postgres_data/
+pgadmin_data/
+*.db
+*.sqlite3
+
+# OS metadata
+.DS_Store
+Thumbs.db

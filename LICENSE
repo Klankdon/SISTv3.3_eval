@@ -1,0 +1,28 @@
+  =============================================================================
+SOFTWARE EVALUATION LICENSE AGREEMENT (COMMERCIAL SANDBOX)
+=============================================================================
+Copyright (c) 2026 Jeremy McGehee ("Developer"). All Rights Reserved.
+
+1. GRANT OF LICENSE: Developer hereby grants to the evaluating entity 
+   ("Licensee") a limited, non-exclusive, non-transferable, fully revocable 
+   license to install, run, and evaluate the Watermark Core Engine V3.3 
+   software solely on internal, non-production servers for a period not to 
+   exceed thirty (30) days from the date of repository access ("Evaluation Period").
+
+2. RESTRICTIONS: Licensee shall not:
+   (a) Deploy the software or any derivative works into a live production 
+       environment serving public users.
+   (b) Decompile, reverse-engineer, or attempt to extract the underlying 
+       algorithmic pipelines, matrix operations, or weights.
+   (c) Modify, rename, or redistribute the source code or compiled container 
+       assets to any third party.
+
+3. TERM AND TERMINATION: This agreement and the associated operational license 
+   automatically terminate at the conclusion of the Evaluation Period. Upon 
+   expiration, all running container instances must be halted. This software 
+   contains automated time-lock safeguards to enforce expiration.
+
+4. INTELLECTUAL PROPERTY: No transfer of intellectual property or ownership 
+   is granted under this license. Commercial production usage requires an 
+   explicit, separately negotiated Commercial Asset Purchase Agreement.
+=============================================================================
