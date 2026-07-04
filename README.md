@@ -59,6 +59,9 @@ Once the container layout reports healthy initialization statuses, verify the ru
 
 Bash
 curl -X GET http://localhost:8000/health
+
+---
+
 📜 Dual-Licensing & Commercial Evaluation Terms
 This repository is dual-licensed under the following frameworks:
 
