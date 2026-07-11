@@ -1,4 +1,6 @@
-# Steganographic Watermark Core Engine (V3.3)
+# Steganographic Watermark Core Engine (V3.3) 
+rebranding to Steganographic Inversion Security Tool (SIST)
+
 ### Enterprise Evaluation Sandbox Ecosystem
 
 This repository contains the standalone, containerized evaluation sandbox for the V3.3 Steganographic Watermark Core Engine. It is structured as a dual-layer platform deployment optimized for high-throughput automated asset protection pipeline testing.
