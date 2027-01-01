@@ -78,4 +78,4 @@ Duration: The evaluation license remains valid for exactly 30 days from the init
 Restrictions: Unauthorized redistribution, packaging out-of-network, or production deployment without an executed proprietary commercial license buyout is strictly prohibited.
 
 **For inquiries regarding custom commercial licensing, proprietary enterprise buyouts, or volume production deployment keys, please contact the author directly.
-jmcgehee@zohomail.com 
+jmcgehee@si-nexus.org 
