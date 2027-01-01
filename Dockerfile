@@ -1,4 +1,3 @@
-
 FROM python:3.10-slim
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -9,15 +8,19 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libgomp1 \
     && rm -rf /var/lib/apt/lists/*
 
+# Create a non-root user for runtime execution
+RUN useradd --create-home --shell /usr/sbin/nologin appuser
+
 WORKDIR /app
 
-RUN pip install --no-cache-dir \
-    numpy==1.26.4 \
-    opencv-python-headless==4.9.0.80 \
-    fastapi==0.110.0 \
-    uvicorn==0.28.0 \
-    python-multipart==0.0.9
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
-COPY app.py .
+COPY app.py ap.py ./
+RUN chown -R appuser:appuser /app
 
-CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8080"]CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8080"]
+USER appuser
+
+EXPOSE 8000 8001
+
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
