@@ -3,16 +3,28 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Local environment files (Protects your credentials)
+# Virtual environments & test/lint caches
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment files (protect credentials; keep example tracked)
 .env
-.env.dev
-.env.prod
+.env.*
+!.env.example
 
 # Docker local volumes and databases
 local_postgres_data/
 pgadmin_data/
 *.db
 *.sqlite3
+
+# Logs & editors
+*.log
+.vscode/
+.idea/
 
 # OS metadata
 .DS_Store
