@@ -1,5 +1,6 @@
-pillow
-psycopg2-binary
 fastapi
 uvicorn[standard]
 python-multipart
+psycopg2-binary
+numpy
+opencv-python-headless
