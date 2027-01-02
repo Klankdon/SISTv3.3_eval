@@ -1,4 +1,4 @@
-# Steganographic Watermark Core Engine (V3.3) 
+# SISTv3.3_eval, Formerly Steganographic Watermark Core Engine (V3.3) 
 rebranding to Steganographic Inversion Security Tool (SIST)
 
 ### Enterprise Evaluation Sandbox Ecosystem
