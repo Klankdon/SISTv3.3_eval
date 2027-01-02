@@ -65,17 +65,10 @@ curl -X GET http://localhost:8000/health
 ---
 
 📜 Dual-Licensing & Commercial Evaluation Terms
-This repository is dual-licensed under the following frameworks:
-
-*Open Source Track (AGPLv3): This repository is publicly governed by the GNU Affero General Public License v3.0. Any modification, network distribution, or integration into a hosted platform requires the full disclosure of your platform's source code under the same copyleft terms.
-
-*Enterprise Evaluation Track (Commercial Sandbox): For enterprise entities conducting a standard architectural or technical compatibility audit, a 30-Day Commercial Evaluation Sandbox License is granted under the following conditions:
-
-Scope: Usage is strictly limited to an isolated, non-production staging or local sandbox environment.
-
-Duration: The evaluation license remains valid for exactly 30 days from the initial launch of the local infrastructure cluster container runtime.
-
-Restrictions: Unauthorized redistribution, packaging out-of-network, or production deployment without an executed proprietary commercial license buyout is strictly prohibited.
-
-**For inquiries regarding custom commercial licensing, proprietary enterprise buyouts, or volume production deployment keys, please contact the author directly.
-jmcgehee@si-nexus.org 
+​This repository is dual-licensed by the copyright holder under the following tracks (this note is for repository clarity and is not legal advice):
+​Open Source Track (AGPL-3.0): Publicly governed by the GNU Affero General Public License v3.0 as included in LICENSE. Modifications, network distribution, or hosted integration under this track carry AGPL-3.0 obligations.
+​Enterprise Evaluation Track (Separate Non-AGPL Sandbox Grant): For entities conducting a technical compatibility audit under a separate evaluation agreement from the copyright holder:
+​Scope: Strictly limited to an isolated, non-production staging or local sandbox environment.
+​Duration: Valid for 30 days from the initial launch of the local infrastructure cluster container runtime.
+​Restrictions: Redistribution, out-of-network packaging, or production deployment outside the repository's license terms requires a separate commercial agreement.
+​For inquiries regarding custom commercial licensing, enterprise agreements, or volume production deployment keys, contact jmcgehee@si-nexus.org.
