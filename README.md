@@ -64,11 +64,17 @@ curl -X GET http://localhost:8000/health
 
 ---
 
-📜 Dual-Licensing & Commercial Evaluation Terms
+📜 **Dual-Licensing & Commercial Evaluation Terms**
 ​This repository is dual-licensed by the copyright holder under the following tracks (this note is for repository clarity and is not legal advice):
-​Open Source Track (AGPL-3.0): Publicly governed by the GNU Affero General Public License v3.0 as included in LICENSE. Modifications, network distribution, or hosted integration under this track carry AGPL-3.0 obligations.
-​Enterprise Evaluation Track (Separate Non-AGPL Sandbox Grant): For entities conducting a technical compatibility audit under a separate evaluation agreement from the copyright holder:
-​Scope: Strictly limited to an isolated, non-production staging or local sandbox environment.
-​Duration: Valid for 30 days from the initial launch of the local infrastructure cluster container runtime.
-​Restrictions: Redistribution, out-of-network packaging, or production deployment outside the repository's license terms requires a separate commercial agreement.
-​For inquiries regarding custom commercial licensing, enterprise agreements, or volume production deployment keys, contact jmcgehee@si-nexus.org.
+
+**​Open Source Track** (*AGPL-3.0*): Publicly governed by the GNU Affero General Public License v3.0 as included in LICENSE. Modifications, network distribution, or hosted integration under this track carry AGPL-3.0 obligations.
+
+**​Enterprise Evaluation Track** (*Separate Non-AGPL Sandbox Grant*): For entities conducting a technical compatibility audit under a separate evaluation agreement from the copyright holder:
+
+**​Scope:** Strictly limited to an isolated, non-production staging or local sandbox environment.
+
+​**Duration:** Valid for 30 days from the initial launch of the local infrastructure cluster container runtime.
+
+**​Restrictions:** Redistribution, out-of-network packaging, or production deployment outside the repository's license terms requires a separate commercial agreement.
+
+**​For inquiries regarding custom commercial licensing, enterprise agreements, or volume production deployment keys, contact** jmcgehee@si-nexus.org.
